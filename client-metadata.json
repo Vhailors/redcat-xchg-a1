@@ -1,0 +1,26 @@
+{
+ "client_id": "https://vhailors.github.io/redcat-xchg-a1/client-metadata.json",
+ "client_name": "rc-xchange-probe",
+ "redirect_uris": [
+  "http://127.0.0.1:8987/cb"
+ ],
+ "grant_types": [
+  "client_credentials",
+  "refresh_token"
+ ],
+ "response_types": [],
+ "token_endpoint_auth_method": "private_key_jwt",
+ "jwks": {
+  "keys": [
+   {
+    "kty": "RSA",
+    "use": "sig",
+    "alg": "RS256",
+    "kid": "rcx1",
+    "n": "6XbQ2W-t1G9rUWb8Mv_rI-mXoDORJ3OhFy7n3_pm1nnEf1sNN5TTc9CKTbIoEIcay-8k11CXq8kYaauLggdS3tiR-OmlOAdjSyb_6rUJ2h83STUpbc1OLcXj_oyffEnmQumHJ-mOAIU-II6DUVlMKi4oGqjcR6GYQbXMeCq9GFFjr5pkPhNNTIgVv3z_4vYB-XEwl9xItf3m_cdUav62NyQ01tQjascDOgYa7OAM-0BHNJgrUwr5ZoLQZPDhpeeBFpZc20ScxhcvY58VV7lhO-e6JPrje_T4-aKwUJbdcKZc6HZhoGI3kRv2INL2MnnQMuuvMpS7JB0FXu1QGZ15Bw",
+    "e": "AQAB"
+   }
+  ]
+ },
+ "scope": "mcp"
+}
